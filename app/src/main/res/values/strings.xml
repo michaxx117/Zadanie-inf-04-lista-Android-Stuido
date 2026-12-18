@@ -1,6 +1,8 @@
 <resources>
     <string name="app_name">My Application</string>
-    <string-array name="lista">
-
+    <string-array name="Obowiazki">
+        <item>Zadanie</item>
+        <item>Sprawdzian</item>
+        <item>Obiad</item>
     </string-array>
 </resources>

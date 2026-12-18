@@ -19,17 +19,20 @@
             android:layout_height="wrap_content"
             android:ems="10"
             android:inputType="text"
-            android:text="Name" />
+            android:hint="Wpisz obowiazek" />
 
         <Button
             android:id="@+id/button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="#FF0000"
-            android:text="Button" />
+            android:backgroundTint="#DC143C"
+            android:text="Dodaj" />
     </LinearLayout>
 
     <ListView
+        android:id="@+id/Lista"
+        android:divider="#DC143C"
+        android:dividerHeight="2dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 

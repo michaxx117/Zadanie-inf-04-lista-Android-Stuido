@@ -15,25 +15,36 @@
 
         <EditText
             android:id="@+id/editTextText2"
-            android:layout_width="320dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_weight="1"
             android:ems="10"
-            android:inputType="text"
-            android:hint="Wpisz obowiazek" />
+            android:hint="Wpisz obowiazek"
+            android:inputType="text" />
 
         <Button
             android:id="@+id/button"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_weight="1"
             android:backgroundTint="#DC143C"
             android:text="Dodaj" />
     </LinearLayout>
 
+    <EditText
+        android:id="@+id/editTextText3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:ems="10"
+        android:hint="Wpisz tutaj opis:"
+        android:inputType="text" />
+
     <ListView
         android:id="@+id/Lista"
+        android:layout_width="match_parent"
+        android:layout_height="638dp"
         android:divider="#DC143C"
-        android:dividerHeight="2dp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
+        android:dividerHeight="2dp" />
 
 </LinearLayout>

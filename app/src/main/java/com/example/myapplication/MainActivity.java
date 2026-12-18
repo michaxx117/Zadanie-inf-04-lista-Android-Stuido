@@ -15,12 +15,13 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 
 public class MainActivity extends AppCompatActivity {
     ListView ListView;
     ArrayList<String> lista;
     ArrayAdapter<String>arrayAdapter;
-    EditText editText;
+    EditText editText, editSubText;
     Button buttonDodaj;
 
     @Override
@@ -41,6 +42,7 @@ public class MainActivity extends AppCompatActivity {
         ListView = findViewById(R.id.Lista);
         editText = findViewById(R.id.editTextText2);
         buttonDodaj = findViewById(R.id.button);
+        editSubText = findViewById(R.id.editTextText3);
         ListView.setAdapter(arrayAdapter);
 
         buttonDodaj.setOnClickListener(
@@ -48,7 +50,8 @@ public class MainActivity extends AppCompatActivity {
                     @Override
                     public void onClick(View view) {
                         String obowiazek = editText.getText().toString();
-                        lista.add(obowiazek);
+                        String opis = editSubText.getText().toString();
+                        lista.add(obowiazek + "\n" + opis);
                         arrayAdapter.notifyDataSetChanged();
                     }
                 }
